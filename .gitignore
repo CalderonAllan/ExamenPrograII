@@ -1,0 +1,7 @@
+target/
+build/
+dist/
+*.class
+*.war
+.nb-gradle/
+nbproject/private/
